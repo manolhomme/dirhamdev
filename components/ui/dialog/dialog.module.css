@@ -1,0 +1,4 @@
+/* Fichier laissé vide. 
+   Les animations et styles sont gérés via les classes data-state de Radix et les utilitaires d'animation de Tailwind CSS.
+   Ceci nécessite une configuration dans `tailwind.config.js` pour les animations `animate-in`, `fade-in`, etc.
+*/

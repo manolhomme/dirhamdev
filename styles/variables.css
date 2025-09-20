@@ -1,0 +1,32 @@
+/* styles/variables.css */
+
+:root {
+  /* ===== PALETTE DE COULEURS ===== */
+  /* Couleurs inspirées du monde de la finance, avec une touche d'élégance */
+  --color-primary: #0A4D68;         /* Un bleu marine profond, pour la confiance */
+  --color-primary-dark: #083D54;    /* Une version plus sombre pour les survols (hover) */
+  --color-accent: #D4AF37;          /* Une couleur Or/Moutarde pour les boutons d'action et accents */
+  --color-background: #F8F9FA;      /* Un blanc très légèrement cassé pour le fond, plus doux pour les yeux */
+  --color-surface: #FFFFFF;         /* Blanc pur pour les cartes et les surfaces surélevées */
+
+  --color-text-primary: #212529;    /* Un noir doux pour le texte principal */
+  --color-text-secondary: #6C757D;  /* Un gris pour le texte secondaire, les descriptions */
+  --color-border: #DEE2E6;          /* Un gris clair pour les bordures et les séparateurs */
+
+  /* ===== TYPOGRAPHIE ===== */
+--font-family-serif: var(--font-playfair), "Georgia", serif; /* NOUVEAU */
+--font-family-sans: var(--font-inter), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+--font-size-sm: 0.875rem; /* 14px */
+  /* ===== ESPACEMENTS ===== */
+  /* Utilise une échelle cohérente pour les marges, paddings, etc. */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-xxl: 48px;
+
+  /* ===== AUTRES ===== */
+  --border-radius: 8px;
+  --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}

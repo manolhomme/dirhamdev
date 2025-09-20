@@ -1,0 +1,48 @@
+/* styles/reset.css */
+
+/*
+  NOTE: Tailwind CSS inclut déjà une version moderne de reset (basée sur modern-normalize).
+  Ce fichier est donc souvent optionnel si vous utilisez `@tailwind base`.
+  Cependant, il peut être utile pour des surcharges spécifiques.
+*/
+
+/* Box-sizing pour un modèle de boîte plus intuitif */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Retirer les marges par défaut */
+body,
+h1, h2, h3, h4, h5, h6,
+p, ol, ul,
+figure,
+blockquote,
+dl,
+dd {
+  margin: 0;
+}
+
+/* Logique de hauteur de ligne plus naturelle */
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Rendre les images plus faciles à travailler */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Retirer les styles de liste par défaut */
+ul, ol {
+  padding: 0;
+  list-style: none;
+}
+
+/* Éléments de formulaire plus cohérents */
+input, button, textarea, select {
+  font: inherit;
+}

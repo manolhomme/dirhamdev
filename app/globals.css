@@ -1,0 +1,32 @@
+/* ======================================================= */
+/*             FICHIER CSS UNIQUE : globals.css              */
+/* ======================================================= */
+
+/* 1. Les directives FONDAMENTALES de Tailwind. Elles doivent être au TOUT DÉBUT. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* 2. NOS STYLES PERSONNALISÉS, placés dans la couche "base" de Tailwind. */
+@layer base {
+  
+  /* Le contenu de l'ancien theme.css est maintenant ici, en sécurité. */
+  :root {
+    /* Couleurs du thème clair (défaut) */
+    --background: hsl(0 0% 100%);
+    --foreground: hsl(222.2 84% 4.9%);
+    --primary: hsl(217 91% 60%);
+    --primary-foreground: hsl(210 40% 98%);
+    --border: hsl(214.3 31.8% 91.4%);
+    --ring: hsl(215 20.2% 65.1%);
+  }
+
+  .dark {
+    /* Couleurs du thème sombre */
+    --background: hsl(222.2 84% 4.9%);
+    --foreground: hsl(210 40% 98%);
+    --border: hsl(217.2 32.6% 17.5%);
+    --ring: hsl(212.7 26.8% 83.9%);
+  }
+}

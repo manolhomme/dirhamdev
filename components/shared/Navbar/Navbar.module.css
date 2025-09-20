@@ -1,0 +1,77 @@
+/* components/shared/Navbar/Navbar.module.css */
+
+.navbar {
+  background-color: var(--color-surface);
+  box-shadow: var(--box-shadow);
+  padding: var(--spacing-md) 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-lg);
+}
+
+.logo {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.navLinks {
+  display: flex;
+  list-style: none;
+  gap: var(--spacing-lg);
+}
+
+.navLinks a {
+  color: var(--color-text-secondary);
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.navLinks a:hover {
+  color: var(--color-primary);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.loginButton, .ctaButton {
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--border-radius);
+  text-decoration: none;
+  font-weight: var(--font-weight-bold);
+  transition: all 0.2s ease;
+  white-space: nowrap; /* Empêche le texte de passer à la ligne */
+}
+
+.loginButton {
+  color: var(--color-primary);
+}
+
+.loginButton:hover {
+  background-color: rgba(10, 77, 104, 0.1); /* Couleur primaire avec opacité */
+}
+
+.ctaButton {
+  background-color: var(--color-accent);
+  color: var(--color-primary);
+}
+
+.ctaButton:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
